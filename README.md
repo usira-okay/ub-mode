@@ -17,4 +17,18 @@
 
 ## Installation
 
-Copy `SKILL.md` into your agent's skills directory as `ub-mode/SKILL.md` (for example `~/.grok/skills/ub-mode/SKILL.md`, `~/.claude/skills/ub-mode/SKILL.md`, or `~/.cursor/skills/ub-mode/SKILL.md`), then invoke `/ub-mode`.
+Install with [`skills`](https://skills.sh/):
+
+```bash
+npx skills add usira-okay/ub-mode
+```
+
+To install globally across your agents:
+
+```bash
+npx skills add usira-okay/ub-mode -g
+```
+
+### Manual Installation
+
+Copy `skills/ub-mode/SKILL.md` into your agent's skills directory as `ub-mode/SKILL.md` (for example `~/.grok/skills/ub-mode/SKILL.md`, `~/.claude/skills/ub-mode/SKILL.md`, or `~/.cursor/skills/ub-mode/SKILL.md`), then invoke `/ub-mode`.
